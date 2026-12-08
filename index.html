@@ -1,96 +1,117 @@
 <!DOCTYPE html>
 <html>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TOUCHLINE</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
 <style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Helvetica, Arial, sans-serif;
-}
-
 body{
+margin:0;
 background:#0a0a0a;
 color:white;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:20px;
+background:#111;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
 }
 
 .hero{
-height:100vh;
-display:flex;
-flex-direction:column;
-justify-content:center;
-align-items:center;
-text-align:center;
-}
-
-h1{
-font-size:5rem;
-letter-spacing:6px;
-}
-
-.slogan{
-margin-top:10px;
-color:#bdbdbd;
-font-size:1.2rem;
-}
-
-.btn{
-margin-top:30px;
-padding:15px 35px;
-background:white;
-color:black;
-text-decoration:none;
-font-weight:bold;
-border-radius:30px;
-}
-
-.section{
 padding:100px 20px;
 text-align:center;
 }
 
-.card{
-max-width:400px;
-margin:auto;
-padding:25px;
-background:#151515;
-border-radius:15px;
+h1{
+font-size:60px;
+margin:0;
 }
 
-footer{
-padding:40px;
+.section{
+padding:70px 20px;
 text-align:center;
-color:#777;
+}
+
+.product{
+background:#181818;
+padding:20px;
+border-radius:12px;
+max-width:350px;
+margin:auto;
+}
+
+button{
+padding:12px 25px;
+border:none;
+background:white;
+color:black;
+font-weight:bold;
+border-radius:50px;
 }
 </style>
 </head>
 
 <body>
 
+<nav>
+<a href="#shop">SHOP</a>
+<a href="#reviews">REVIEWS</a>
+<a href="#suggestions">SUGGESTIONS</a>
+<a href="#contact">CONTACT</a>
+</nav>
+
 <div class="hero">
 <h1>TOUCHLINE</h1>
-<p class="slogan">NEVER OUT OF PLAY</p>
-<a href="#" class="btn">SHOP NOW</a>
+<p>NEVER OUT OF PLAY</p>
+<p>BUILT FOR THIS MOMENT</p>
 </div>
 
-<div class="section">
-<div class="card">
-<h2>Built For This Moment</h2>
-<br>
-<p>
-Premium football-inspired streetwear
-designed for those who never stop moving.
-</p>
+<div class="section" id="shop">
+<h2>SHOP</h2>
+
+<div class="product">
+<h3>TOUCHLINE OVERSIZED TEE</h3>
+<p>8 BD</p>
+<button>COMING SOON</button>
 </div>
 </div>
 
-<footer>
-TOUCHLINE © 2026
-</footer>
+<div class="section" id="reviews">
+<h2>REVIEWS</h2>
+
+<p>⭐⭐⭐⭐⭐ Amazing fit.</p>
+<p>⭐⭐⭐⭐ Comfortable material.</p>
+<p>⭐⭐ Could improve sizing.</p>
+
+</div>
+
+<div class="section" id="suggestions">
+<h2>SUGGESTION CENTER</h2>
+
+<p>Want a new color?</p>
+<p>Want a hoodie?</p>
+<p>Send us a DM on TikTok.</p>
+
+</div>
+
+<div class="section" id="contact">
+<h2>CONTACT</h2>
+
+<p>TikTok: @touchline</p>
+<p>Email: touchline@email.com</p>
+
+</div>
 
 </body>
 </html>
+
