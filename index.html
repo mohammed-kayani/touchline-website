@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>TOUCHLINE</title>
 
 <style>
@@ -16,7 +17,7 @@ scroll-behavior:smooth;
 }
 
 body{
-background:#0a0a0a;
+background:#000;
 color:white;
 }
 
@@ -27,18 +28,19 @@ background:#111;
 padding:20px;
 display:flex;
 justify-content:center;
-gap:25px;
+gap:20px;
 z-index:100;
+flex-wrap:wrap;
 }
 
 nav a{
-text-decoration:none;
 color:white;
+text-decoration:none;
 font-weight:bold;
 }
 
 .hero{
-height:100vh;
+min-height:85vh;
 display:flex;
 flex-direction:column;
 justify-content:center;
@@ -48,23 +50,24 @@ padding:20px;
 }
 
 .hero h1{
-font-size:70px;
-letter-spacing:8px;
+font-size:clamp(40px,10vw,90px);
+letter-spacing:4px;
 }
 
 .hero p{
 margin-top:10px;
-color:#bdbdbd;
+color:#bbb;
 }
 
 .button{
 margin-top:25px;
 padding:15px 35px;
+border-radius:40px;
 background:white;
 color:black;
-text-decoration:none;
-border-radius:30px;
 font-weight:bold;
+text-decoration:none;
+display:inline-block;
 }
 
 .section{
@@ -78,53 +81,43 @@ font-size:40px;
 }
 
 .product{
-max-width:400px;
+max-width:450px;
 margin:auto;
-background:#181818;
+background:#111;
 padding:30px;
 border-radius:20px;
 }
 
-.product h3{
-margin-bottom:15px;
-}
-
-.product p{
-margin-bottom:15px;
-}
-
 .buy-btn{
-padding:12px 25px;
-border:none;
-border-radius:25px;
-cursor:pointer;
+display:inline-block;
+margin-top:20px;
+padding:14px 28px;
+background:white;
+color:black;
 font-weight:bold;
+border-radius:30px;
+text-decoration:none;
 }
 
-.review{
-max-width:500px;
-margin:15px auto;
-background:#151515;
-padding:20px;
-border-radius:12px;
-}
-
-.suggestion{
+.review-form,
+.suggestion-form{
 max-width:600px;
 margin:auto;
-background:#151515;
-padding:25px;
-border-radius:12px;
+background:#111;
+padding:30px;
+border-radius:20px;
 }
 
-input, textarea{
+input,
+textarea,
+select{
 width:100%;
 padding:12px;
 margin-top:10px;
-background:#222;
 border:none;
+border-radius:10px;
+background:#222;
 color:white;
-border-radius:8px;
 }
 
 textarea{
@@ -134,17 +127,21 @@ height:120px;
 .submit{
 margin-top:15px;
 padding:12px 25px;
-background:white;
-color:black;
 border:none;
 border-radius:25px;
 font-weight:bold;
+cursor:pointer;
+}
+
+.contact{
+font-size:18px;
+line-height:2;
 }
 
 footer{
-padding:40px;
+padding:30px;
 text-align:center;
-color:#888;
+color:#777;
 }
 
 </style>
@@ -180,11 +177,14 @@ color:#888;
 
 <h3>TOUCHLINE OVERSIZED TEE</h3>
 
-<p>8 BD</p>
+<p>Price: 8 BD</p>
 
-<p>Premium streetwear fit.</p>
+<p>Premium oversized streetwear T-shirt.</p>
 
-<button class="buy-btn">COMING SOON</button>
+<a class="buy-btn"
+href="mailto:mohammedhkayani13@gmail.com?subject=TOUCHLINE%20Order&body=Name:%0D%0A%0D%0ALocation:%0D%0A%0D%0ASize:%0D%0A%0D%0AQuantity:%0D%0A%0D%0AQuestions:">
+BUY NOW
+</a>
 
 </div>
 
@@ -192,64 +192,12 @@ color:#888;
 
 <section class="section" id="reviews">
 
-<h2>REVIEWS</h2>
+<h2>LEAVE A REVIEW</h2>
 
-<div class="review">
-⭐⭐⭐⭐⭐
-<br><br>
-Amazing quality and fit.
-</div>
+<div class="review-form">
 
-<div class="review">
-⭐⭐⭐⭐
-<br><br>
-Very comfortable material.
-</div>
+<input type="text" placeholder="Your Name">
 
-<div class="review">
-⭐⭐
-<br><br>
-Sizing could be improved.
-</div>
-
-</section>
-
-<section class="section" id="suggestions">
-
-<h2>SUGGESTION CENTER</h2>
-
-<div class="suggestion">
-
-<input placeholder="Your Name">
-
-<textarea placeholder="Suggest a new design, colour or product..."></textarea>
-
-<button class="submit">
-SUBMIT
-</button>
-
-</div>
-
-</section>
-
-<section class="section" id="contact">
-
-<h2>CONTACT</h2>
-
-<p>TikTok: @touchline</p>
-
-<br>
-
-<p>Instagram: @touchline</p>
-
-</section>
-
-<footer>
-
-TOUCHLINE © 2026
-
-</footer>
-
-</body>
-</html>
-
+<select>
+<option>Choose Rating</option>
+<option>
