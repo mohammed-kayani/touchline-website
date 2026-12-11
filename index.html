@@ -3,7 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>TOUCHLINE</title>
 
 <style>
@@ -29,8 +28,8 @@ padding:20px;
 display:flex;
 justify-content:center;
 gap:20px;
-z-index:100;
 flex-wrap:wrap;
+z-index:100;
 }
 
 nav a{
@@ -40,7 +39,7 @@ font-weight:bold;
 }
 
 .hero{
-min-height:85vh;
+min-height:90vh;
 display:flex;
 flex-direction:column;
 justify-content:center;
@@ -50,24 +49,23 @@ padding:20px;
 }
 
 .hero h1{
-font-size:clamp(40px,10vw,90px);
-letter-spacing:4px;
+font-size:clamp(42px,10vw,90px);
+letter-spacing:6px;
 }
 
 .hero p{
 margin-top:10px;
-color:#bbb;
+color:#bdbdbd;
 }
 
-.button{
+.shop-btn{
 margin-top:25px;
 padding:15px 35px;
-border-radius:40px;
 background:white;
 color:black;
-font-weight:bold;
 text-decoration:none;
-display:inline-block;
+font-weight:bold;
+border-radius:40px;
 }
 
 .section{
@@ -76,12 +74,12 @@ text-align:center;
 }
 
 .section h2{
-margin-bottom:20px;
 font-size:40px;
+margin-bottom:25px;
 }
 
-.product{
-max-width:450px;
+.card{
+max-width:500px;
 margin:auto;
 background:#111;
 padding:30px;
@@ -90,29 +88,20 @@ border-radius:20px;
 
 .buy-btn{
 display:inline-block;
-margin-top:20px;
-padding:14px 28px;
+margin-top:15px;
+padding:14px 30px;
 background:white;
 color:black;
-font-weight:bold;
-border-radius:30px;
 text-decoration:none;
-}
-
-.review-form,
-.suggestion-form{
-max-width:600px;
-margin:auto;
-background:#111;
-padding:30px;
-border-radius:20px;
+border-radius:30px;
+font-weight:bold;
 }
 
 input,
 textarea,
 select{
 width:100%;
-padding:12px;
+padding:14px;
 margin-top:10px;
 border:none;
 border-radius:10px;
@@ -126,20 +115,25 @@ height:120px;
 
 .submit{
 margin-top:15px;
-padding:12px 25px;
+padding:14px 25px;
+background:white;
+color:black;
 border:none;
-border-radius:25px;
+border-radius:30px;
 font-weight:bold;
 cursor:pointer;
 }
 
-.contact{
-font-size:18px;
-line-height:2;
+.review-box{
+max-width:500px;
+margin:20px auto;
+background:#111;
+padding:20px;
+border-radius:15px;
 }
 
 footer{
-padding:30px;
+padding:40px;
 text-align:center;
 color:#777;
 }
@@ -165,7 +159,9 @@ color:#777;
 
 <p>BUILT FOR THIS MOMENT</p>
 
-<a class="button" href="#shop">SHOP NOW</a>
+<a href="#shop" class="shop-btn">
+SHOP NOW
+</a>
 
 </section>
 
@@ -173,16 +169,20 @@ color:#777;
 
 <h2>SHOP</h2>
 
-<div class="product">
+<div class="card">
 
 <h3>TOUCHLINE OVERSIZED TEE</h3>
 
+<br>
+
 <p>Price: 8 BD</p>
+
+<br>
 
 <p>Premium oversized streetwear T-shirt.</p>
 
 <a class="buy-btn"
-href="mailto:mohammedhkayani13@gmail.com?subject=TOUCHLINE%20Order&body=Name:%0D%0A%0D%0ALocation:%0D%0A%0D%0ASize:%0D%0A%0D%0AQuantity:%0D%0A%0D%0AQuestions:">
+href="https://wa.me/97338389393?text=Hi%20I%20want%20to%20buy%20the%20TOUCHLINE%20Oversized%20Tee">
 BUY NOW
 </a>
 
@@ -194,10 +194,82 @@ BUY NOW
 
 <h2>LEAVE A REVIEW</h2>
 
-<div class="review-form">
+<div class="card">
 
 <input type="text" placeholder="Your Name">
 
 <select>
-<option>Choose Rating</option>
-<option>
+<option>Select Rating</option>
+<option>⭐ 1 Star</option>
+<option>⭐ 2 Stars</option>
+<option>⭐ 3 Stars</option>
+<option>⭐ 4 Stars</option>
+<option>⭐ 5 Stars</option>
+</select>
+
+<textarea placeholder="Tell us why you chose this rating..."></textarea>
+
+<a class="buy-btn"
+href="https://wa.me/97338389393?text=Hi%20I%20would%20like%20to%20leave%20a%20review%20for%20TOUCHLINE">
+SUBMIT REVIEW
+</a>
+
+</div>
+
+</section>
+
+<section class="section" id="suggestions">
+
+<h2>SUGGESTION CENTER</h2>
+
+<div class="card">
+
+<input type="text" placeholder="Your Name">
+
+<textarea placeholder="Suggest a new T-shirt, colour, slogan, hoodie or design..."></textarea>
+
+<a class="buy-btn"
+href="https://wa.me/97338389393?text=Hi%20I%20have%20a%20suggestion%20for%20TOUCHLINE">
+SEND SUGGESTION
+</a>
+
+</div>
+
+</section>
+
+<section class="section" id="contact">
+
+<h2>CONTACT</h2>
+
+<div class="card">
+
+<p>Questions?</p>
+
+<br>
+
+<p>WhatsApp:</p>
+
+<p>+973 3838 9393</p>
+
+<br>
+
+<p>Email:</p>
+
+<p>mohammedhkayani13@gmail.com</p>
+
+</div>
+
+</section>
+
+<footer>
+
+TOUCHLINE © 2026
+
+<br><br>
+
+NEVER OUT OF PLAY
+
+</footer>
+
+</body>
+</html>
