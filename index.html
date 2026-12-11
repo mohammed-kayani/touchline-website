@@ -3,7 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>TOUCHLINE</title>
 
 <style>
@@ -12,7 +11,7 @@
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:Helvetica, Arial, sans-serif;
+font-family:Helvetica,Arial,sans-serif;
 scroll-behavior:smooth;
 }
 
@@ -28,8 +27,8 @@ background:#111;
 padding:20px;
 display:flex;
 justify-content:center;
-flex-wrap:wrap;
 gap:20px;
+flex-wrap:wrap;
 z-index:100;
 }
 
@@ -40,7 +39,7 @@ font-weight:bold;
 }
 
 .hero{
-height:90vh;
+min-height:90vh;
 display:flex;
 flex-direction:column;
 justify-content:center;
@@ -50,23 +49,23 @@ padding:20px;
 }
 
 .hero h1{
-font-size:clamp(50px,10vw,90px);
+font-size:clamp(42px,10vw,90px);
 letter-spacing:6px;
 }
 
 .hero p{
-color:#bbb;
 margin-top:10px;
+color:#bdbdbd;
 }
 
 .shop-btn{
 margin-top:25px;
+padding:15px 35px;
 background:white;
 color:black;
-padding:15px 35px;
-border-radius:40px;
 text-decoration:none;
 font-weight:bold;
+border-radius:40px;
 }
 
 .section{
@@ -75,12 +74,12 @@ text-align:center;
 }
 
 .section h2{
-margin-bottom:25px;
 font-size:40px;
+margin-bottom:25px;
 }
 
 .card{
-max-width:600px;
+max-width:500px;
 margin:auto;
 background:#111;
 padding:30px;
@@ -89,12 +88,12 @@ border-radius:20px;
 
 .buy-btn{
 display:inline-block;
-margin-top:20px;
-padding:15px 30px;
+margin-top:15px;
+padding:14px 30px;
 background:white;
 color:black;
-border-radius:30px;
 text-decoration:none;
+border-radius:30px;
 font-weight:bold;
 }
 
@@ -102,16 +101,35 @@ input,
 textarea,
 select{
 width:100%;
-padding:15px;
+padding:14px;
 margin-top:10px;
-background:#222;
 border:none;
 border-radius:10px;
+background:#222;
 color:white;
 }
 
 textarea{
-height:140px;
+height:120px;
+}
+
+.submit{
+margin-top:15px;
+padding:14px 25px;
+background:white;
+color:black;
+border:none;
+border-radius:30px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.review-box{
+max-width:500px;
+margin:20px auto;
+background:#111;
+padding:20px;
+border-radius:15px;
 }
 
 footer{
@@ -147,7 +165,7 @@ SHOP NOW
 
 </section>
 
-<section id="shop" class="section">
+<section class="section" id="shop">
 
 <h2>SHOP</h2>
 
@@ -161,10 +179,10 @@ SHOP NOW
 
 <br>
 
-<p>Premium oversized streetwear t-shirt.</p>
+<p>Premium oversized streetwear T-shirt.</p>
 
 <a class="buy-btn"
-href="https://wa.me/97338389393?text=Hi%20I%20want%20to%20order%20the%20TOUCHLINE%20Oversized%20Tee%0A%0AFull%20Name%3A%0A%0ALocation%3A%0A%0ASize%20(S%2FM%2FL%2FXL)%3A%0A%0AQuantity%3A%0A%0AQuestions%3A">
+href="https://wa.me/97338389393?text=Hi%20I%20want%20to%20buy%20the%20TOUCHLINE%20Oversized%20Tee">
 BUY NOW
 </a>
 
@@ -172,7 +190,7 @@ BUY NOW
 
 </section>
 
-<section id="reviews" class="section">
+<section class="section" id="reviews">
 
 <h2>LEAVE A REVIEW</h2>
 
@@ -192,7 +210,7 @@ BUY NOW
 <textarea placeholder="Tell us why you chose this rating..."></textarea>
 
 <a class="buy-btn"
-href="https://wa.me/97338389393?text=TOUCHLINE%20Review%0A%0AName%3A%0A%0ARating%20(1-5)%3A%0A%0AReview%3A">
+href="https://wa.me/97338389393?text=Hi%20I%20would%20like%20to%20leave%20a%20review%20for%20TOUCHLINE">
 SUBMIT REVIEW
 </a>
 
@@ -200,7 +218,7 @@ SUBMIT REVIEW
 
 </section>
 
-<section id="suggestions" class="section">
+<section class="section" id="suggestions">
 
 <h2>SUGGESTION CENTER</h2>
 
@@ -208,10 +226,10 @@ SUBMIT REVIEW
 
 <input type="text" placeholder="Your Name">
 
-<textarea placeholder="Suggest a new t-shirt, colour, slogan, hoodie or design..."></textarea>
+<textarea placeholder="Suggest a new T-shirt, colour, slogan, hoodie or design..."></textarea>
 
 <a class="buy-btn"
-href="https://wa.me/97338389393?text=TOUCHLINE%20Suggestion%0A%0AName%3A%0A%0ASuggestion%3A">
+href="https://wa.me/97338389393?text=Hi%20I%20have%20a%20suggestion%20for%20TOUCHLINE">
 SEND SUGGESTION
 </a>
 
@@ -219,7 +237,7 @@ SEND SUGGESTION
 
 </section>
 
-<section id="contact" class="section">
+<section class="section" id="contact">
 
 <h2>CONTACT</h2>
 
