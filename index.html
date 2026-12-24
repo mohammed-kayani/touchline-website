@@ -1,257 +1,607 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>TOUCHLINE</title>
+<title>TOUCHLINE | Never Out of Play</title>
 
 <style>
 
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Helvetica, Arial, sans-serif;
-scroll-behavior:smooth;
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
-body{
-background:#000;
-color:white;
+body {
+    margin: 0;
+    background: #090909;
+    color: white;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
-nav{
-position:sticky;
-top:0;
-background:#111;
-padding:20px;
-display:flex;
-justify-content:center;
-flex-wrap:wrap;
-gap:20px;
-z-index:100;
+nav {
+    background: #111;
+    padding: 18px;
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
-nav a{
-color:white;
-text-decoration:none;
-font-weight:bold;
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
 }
 
-.hero{
-height:90vh;
-display:flex;
-flex-direction:column;
-justify-content:center;
-align-items:center;
-text-align:center;
-padding:20px;
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
 }
 
-.hero h1{
-font-size:clamp(50px,10vw,90px);
-letter-spacing:6px;
+.hero h1 {
+    font-size: clamp(30px, 9vw, 90px);
+    letter-spacing: 3px;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    margin-bottom: 10px;
 }
 
-.hero p{
-color:#bbb;
-margin-top:10px;
+.hero p {
+    color: #bbb;
+    letter-spacing: 2px;
 }
 
-.shop-btn{
-margin-top:25px;
-background:white;
-color:black;
-padding:15px 35px;
-border-radius:40px;
-text-decoration:none;
-font-weight:bold;
+.section {
+    padding: 70px 20px;
+    text-align: center;
+    scroll-margin-top: 90px;
 }
 
-.section{
-padding:80px 20px;
-text-align:center;
+.section h2 {
+    font-size: clamp(26px, 5vw, 40px);
+    margin-bottom: 30px;
 }
 
-.section h2{
-margin-bottom:25px;
-font-size:40px;
+.button {
+    display: inline-block;
+    background: white;
+    color: black;
+    padding: 15px 28px;
+    border: none;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
 }
 
-.card{
-max-width:600px;
-margin:auto;
-background:#111;
-padding:30px;
-border-radius:20px;
+.products {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
 }
 
-.buy-btn{
-display:inline-block;
-margin-top:20px;
-padding:15px 30px;
-background:white;
-color:black;
-border-radius:30px;
-text-decoration:none;
-font-weight:bold;
+.product {
+    background: #171717;
+    border-radius: 15px;
+    overflow: hidden;
+    padding-bottom: 25px;
+}
+
+.product img {
+    width: 100%;
+    display: block;
+}
+
+.product h3 {
+    padding: 0 15px;
+}
+
+.product p {
+    color: #bbb;
+    padding: 0 15px;
+}
+
+.price {
+    font-size: 24px;
+    font-weight: bold;
+    color: white !important;
+}
+
+.new {
+    color: #b9a9ff;
+    font-size: 13px;
+}
+
+.tag {
+    display: inline-block;
+    background: black;
+    border: 1px solid #777;
+    padding: 8px 15px;
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.card {
+    max-width: 600px;
+    margin: auto;
+    background: #171717;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-top: 18px;
+    font-weight: bold;
 }
 
 input,
 textarea,
-select{
-width:100%;
-padding:15px;
-margin-top:10px;
-background:#222;
-border:none;
-border-radius:10px;
-color:white;
+select {
+    width: 100%;
+    padding: 14px;
+    margin-top: 8px;
+    background: #252525;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 8px;
+    font-family: inherit;
 }
 
-textarea{
-height:140px;
+textarea {
+    min-height: 130px;
 }
 
-footer{
-padding:40px;
-text-align:center;
-color:#777;
+.note {
+    color: #aaa;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 15px;
+    color: #888;
+    border-top: 1px solid #333;
+}
+
+@media(max-width: 650px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 65vh;
+    }
+
+    .section {
+        padding: 55px 15px;
+    }
 }
 
 </style>
-
 </head>
 
 <body>
 
 <nav>
-<a href="#shop">SHOP</a>
-<a href="#reviews">REVIEWS</a>
-<a href="#suggestions">SUGGESTIONS</a>
-<a href="#contact">CONTACT</a>
+    <a href="#home">HOME</a>
+    <a href="#shop">SHOP</a>
+    <a href="#reviews">REVIEWS</a>
+    <a href="#suggestions">SUGGESTIONS</a>
+    <a href="#contact">CONTACT</a>
 </nav>
 
-<section class="hero">
+<!-- HOME -->
 
-<h1>TOUCHLINE</h1>
+<section class="hero" id="home">
 
-<p>NEVER OUT OF PLAY</p>
+    <h1>TOUCHLINE</h1>
 
-<p>BUILT FOR THIS MOMENT</p>
+    <p>NEVER OUT OF PLAY</p>
 
-<a href="#shop" class="shop-btn">
-SHOP NOW
-</a>
+    <p>BUILT FOR THIS MOMENT</p>
 
-</section>
-
-<section id="shop" class="section">
-
-<h2>SHOP</h2>
-
-<div class="card">
-
-<h3>TOUCHLINE OVERSIZED TEE</h3>
-
-<br>
-
-<p>Price: 8 BD</p>
-
-<br>
-
-<p>Premium oversized streetwear t-shirt.</p>
-
-<a class="buy-btn"
-href="https://wa.me/97338389393?text=Hi%20I%20want%20to%20order%20the%20TOUCHLINE%20Oversized%20Tee%0A%0AFull%20Name%3A%0A%0ALocation%3A%0A%0ASize%20(S%2FM%2FL%2FXL)%3A%0A%0AQuantity%3A%0A%0AQuestions%3A">
-BUY NOW
-</a>
-
-</div>
+    <a class="button" href="#shop">
+        SHOP NOW
+    </a>
 
 </section>
 
-<section id="reviews" class="section">
+<!-- SHOP -->
 
-<h2>LEAVE A REVIEW</h2>
+<section class="section" id="shop">
 
-<div class="card">
+    <h2>THE COLLECTION</h2>
 
-<input type="text" placeholder="Your Name">
+    <div class="products">
 
-<select>
-<option>Select Rating</option>
-<option>⭐ 1 Star</option>
-<option>⭐ 2 Stars</option>
-<option>⭐ 3 Stars</option>
-<option>⭐ 4 Stars</option>
-<option>⭐ 5 Stars</option>
-</select>
+        <!-- SIGNATURE TEE -->
 
-<textarea placeholder="Tell us why you chose this rating..."></textarea>
+        <div class="product">
 
-<a class="buy-btn"
-href="https://wa.me/97338389393?text=TOUCHLINE%20Review%0A%0AName%3A%0A%0ARating%20(1-5)%3A%0A%0AReview%3A">
-SUBMIT REVIEW
-</a>
+            <img
+                src="signature-tee.jpg"
+                alt="TOUCHLINE Signature Tee front and back"
+            >
 
-</div>
+            <h3>TOUCHLINE Signature Tee</h3>
+
+            <span class="tag">TOUCHLINE</span>
+
+            <p>
+                Premium black oversized T-shirt.
+            </p>
+
+            <p class="price">8 BD</p>
+
+            <a
+                class="button"
+                id="buySignature"
+                href="https://wa.me/97338389393"
+                target="_blank"
+                rel="noopener"
+            >
+                BUY NOW
+            </a>
+
+        </div>
+
+        <!-- GALAXY TEE -->
+
+        <div class="product">
+
+            <img
+                src="galaxy-tee.jpg"
+                alt="TOUCHLINE Galaxy Tee front and back"
+            >
+
+            <h3>
+                TOUCHLINE Galaxy Tee
+                <span class="new">
+                    (NEWLY RELEASED!)
+                </span>
+            </h3>
+
+            <span class="tag">TOUCHLINE</span>
+
+            <p>
+                Galaxy-inspired black oversized T-shirt.
+            </p>
+
+            <p class="price">8 BD</p>
+
+            <a
+                class="button"
+                id="buyGalaxy"
+                href="https://wa.me/97338389393"
+                target="_blank"
+                rel="noopener"
+            >
+                BUY NOW
+            </a>
+
+        </div>
+
+    </div>
+
+    <p class="note">
+        Orders are arranged through WhatsApp.
+        Availability and delivery costs are confirmed
+        before payment.
+    </p>
 
 </section>
 
-<section id="suggestions" class="section">
+<!-- REVIEWS -->
 
-<h2>SUGGESTION CENTER</h2>
+<section class="section" id="reviews">
 
-<div class="card">
+    <h2>LEAVE A REVIEW</h2>
 
-<input type="text" placeholder="Your Name">
+    <div class="card">
 
-<textarea placeholder="Suggest a new t-shirt, colour, slogan, hoodie or design..."></textarea>
+        <form id="reviewForm">
 
-<a class="buy-btn"
-href="https://wa.me/97338389393?text=TOUCHLINE%20Suggestion%0A%0AName%3A%0A%0ASuggestion%3A">
-SEND SUGGESTION
-</a>
+            <label for="reviewName">
+                Your Name
+            </label>
 
-</div>
+            <input
+                id="reviewName"
+                name="name"
+                type="text"
+                required
+                maxlength="80"
+                placeholder="Enter your name"
+            >
+
+            <label for="rating">
+                Choose Your Rating
+            </label>
+
+            <select id="rating" name="rating" required>
+
+                <option value="">
+                    Select 1-5 Stars
+                </option>
+
+                <option value="1">
+                    ★ 1 Star
+                </option>
+
+                <option value="2">
+                    ★★ 2 Stars
+                </option>
+
+                <option value="3">
+                    ★★★ 3 Stars
+                </option>
+
+                <option value="4">
+                    ★★★★ 4 Stars
+                </option>
+
+                <option value="5">
+                    ★★★★★ 5 Stars
+                </option>
+
+            </select>
+
+            <label for="reviewText">
+                Write Your Review
+            </label>
+
+            <textarea
+                id="reviewText"
+                name="review"
+                required
+                maxlength="1500"
+                placeholder="Tell us what you liked or disliked..."
+            ></textarea>
+
+            <button class="button" type="submit">
+                SEND REVIEW ON WHATSAPP
+            </button>
+
+        </form>
+
+        <p class="note">
+            Honest reviews are welcome, including negative
+            feedback. Reviews are sent through WhatsApp
+            and are not automatically published.
+        </p>
+
+    </div>
 
 </section>
 
-<section id="contact" class="section">
+<!-- SUGGESTION CENTER -->
 
-<h2>CONTACT</h2>
+<section class="section" id="suggestions">
 
-<div class="card">
+    <h2>SUGGESTION CENTER</h2>
 
-<p>Questions?</p>
+    <p>
+        Help us design the next TOUCHLINE collection.
+    </p>
 
-<br>
+    <div class="card">
 
-<p>WhatsApp:</p>
+        <form id="suggestionForm">
 
-<p>+973 3838 9393</p>
+            <label for="suggestionName">
+                Your Name
+            </label>
 
-<br>
+            <input
+                id="suggestionName"
+                name="name"
+                type="text"
+                required
+                maxlength="80"
+                placeholder="Enter your name"
+            >
 
-<p>Email:</p>
+            <label for="suggestionText">
+                Your Suggestion
+            </label>
 
-<p>mohammedhkayani13@gmail.com</p>
+            <textarea
+                id="suggestionText"
+                name="suggestion"
+                required
+                maxlength="1500"
+                placeholder="Suggest a design, colour, slogan or clothing item..."
+            ></textarea>
 
-</div>
+            <button class="button" type="submit">
+                SEND SUGGESTION ON WHATSAPP
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="section" id="contact">
+
+    <h2>CONTACT US</h2>
+
+    <div class="card">
+
+        <p>Have questions about your order?</p>
+
+        <p>
+            WhatsApp:
+            <a href="https://wa.me/97338389393">
+                +973 3838 9393
+            </a>
+        </p>
+
+        <p>
+            Email:
+            <a href="mailto:mohammedhkayani13@gmail.com">
+                mohammedhkayani13@gmail.com
+            </a>
+        </p>
+
+    </div>
 
 </section>
 
 <footer>
 
-TOUCHLINE © 2026
+    TOUCHLINE © 2026
 
-<br><br>
+    <br><br>
 
-NEVER OUT OF PLAY
+    NEVER OUT OF PLAY
 
 </footer>
+
+<script>
+
+// TOUCHLINE WhatsApp number
+
+const phone = "97338389393";
+
+
+// Open WhatsApp with a prepared message
+
+function openWhatsApp(message) {
+
+    const url =
+        "https://wa.me/" +
+        phone +
+        "?text=" +
+        encodeURIComponent(message);
+
+    window.open(url, "_blank");
+
+}
+
+
+// Create a separate order message for each shirt
+
+function createOrderMessage(product) {
+
+    return (
+        "Hi, I want to order the " + product +
+        " (8 BD)." +
+
+        "\n\nFull Name: ________________" +
+
+        "\n\nLocation: ________________" +
+
+        "\n\nSize (S/M/L/XL): ________________" +
+
+        "\n\nQuantity: ________________" +
+
+        "\n\nQuestions: ________________"
+    );
+
+}
+
+
+// Signature Tee WhatsApp button
+
+document.getElementById("buySignature").href =
+    "https://wa.me/" +
+    phone +
+    "?text=" +
+    encodeURIComponent(
+        createOrderMessage("TOUCHLINE Signature Tee")
+    );
+
+
+// Galaxy Tee WhatsApp button
+
+document.getElementById("buyGalaxy").href =
+    "https://wa.me/" +
+    phone +
+    "?text=" +
+    encodeURIComponent(
+        createOrderMessage("TOUCHLINE Galaxy Tee")
+    );
+
+
+// Submit review
+
+document.getElementById("reviewForm")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const name =
+        document.getElementById("reviewName").value;
+
+    const rating =
+        document.getElementById("rating").value;
+
+    const review =
+        document.getElementById("reviewText").value;
+
+    const message =
+        "TOUCHLINE REVIEW" +
+
+        "\n\nName: " + name +
+
+        "\n\nRating (1-5): " + rating +
+
+        "\n\nReview: " + review;
+
+    openWhatsApp(message);
+
+});
+
+
+// Submit suggestion
+
+document.getElementById("suggestionForm")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const name =
+        document.getElementById("suggestionName").value;
+
+    const suggestion =
+        document.getElementById("suggestionText").value;
+
+    const message =
+        "TOUCHLINE SUGGESTION" +
+
+        "\n\nName: " + name +
+
+        "\n\nSuggestion: " + suggestion;
+
+    openWhatsApp(message);
+
+});
+
+</script>
 
 </body>
 </html>
